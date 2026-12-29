@@ -1,0 +1,2 @@
+- Les rives sont {++fixées mécaniquement et ++}ventilées. ^b1
+- Les noues sont en {~~zinc~>cuivre~~}. ^b2

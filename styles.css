@@ -1,0 +1,84 @@
+/* OpenSpecs for Obsidian. SPDX-License-Identifier: MPL-2.0. Colours are those of the theme. */
+
+.openspecs {
+	white-space: normal;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.2em;
+}
+
+.openspecs.is-open {
+	text-decoration: underline dotted var(--text-warning);
+}
+
+.openspecs.is-set {
+	text-decoration: underline dotted var(--text-faint);
+}
+
+.openspecs.is-error {
+	text-decoration: underline wavy var(--text-error);
+}
+
+.openspecs-ref,
+.openspecs-quiet {
+	color: var(--text-muted);
+}
+
+.openspecs-part {
+	font-size: var(--font-ui-small);
+	font-weight: var(--font-semibold);
+	text-decoration: none;
+}
+
+.openspecs-part.is-open {
+	text-decoration: none;
+	color: var(--text-warning);
+}
+
+.openspecs-noprint {
+	margin-inline-start: 0.5em;
+	font-size: var(--font-ui-smaller);
+	font-weight: var(--font-normal);
+	color: var(--text-muted);
+}
+
+/* Every line of a variant or optional part: a line in the margin. The first shadow keeps it clear of the text. */
+.markdown-source-view.mod-cm6 .cm-line.openspecs-in-part,
+.markdown-rendered .openspecs-in-part {
+	box-shadow:
+		-10px 0 0 0 var(--background-primary),
+		-12px 0 0 0 var(--background-modifier-border-focus);
+}
+
+/* A variant that is not selected, an optional part that is dropped. */
+.openspecs-left,
+.openspecs-left .openspecs {
+	color: var(--text-faint);
+}
+
+.openspecs-upright,
+.openspecs-upright * {
+	font-style: normal;
+	font-weight: var(--font-normal);
+}
+
+/* The heading of an article, in the place of the inline title. */
+.openspecs-title,
+.markdown-rendered h1.openspecs-title {
+	margin-block: 0 0.5em;
+	font-family: var(--inline-title-font);
+	font-size: var(--inline-title-size);
+	font-style: var(--inline-title-style);
+	font-variant: var(--inline-title-variant);
+	font-weight: var(--inline-title-weight);
+	line-height: var(--inline-title-line-height);
+	color: var(--inline-title-color);
+}
+
+.openspecs-code {
+	font-weight: var(--font-normal);
+	color: var(--text-muted);
+}
+
+.openspecs-titled .inline-title:has(+ .openspecs-title) {
+	display: none;
+}

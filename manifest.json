@@ -1,0 +1,9 @@
+{
+	"id": "openspecs",
+	"name": "OpenSpecs",
+	"version": "0.1.0",
+	"minAppVersion": "1.15.0",
+	"description": "Draws the choices, values, properties, variants and measurements of specification clauses written in the open OpenSpecs format. Reads your notes, never changes them.",
+	"author": "Mattias D'Hooghe (architectesassoc+)",
+	"isDesktopOnly": false
+}
