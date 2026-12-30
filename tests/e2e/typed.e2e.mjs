@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// Copyright (c) 2026 Mattias D'Hooghe (architectesassoc+)
+// Copyright (c) 2026 Mattias D'Hooghe
 // Where Obsidian renders without telling which lines: the PDF export, table cells and callouts in Live Preview.
 import assert from 'node:assert/strict';
 

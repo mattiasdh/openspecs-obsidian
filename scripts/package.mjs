@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// Copyright (c) 2026 Mattias D'Hooghe (architectesassoc+)
+// Copyright (c) 2026 Mattias D'Hooghe
 // `npm run package [-- <folder with more notes>]` makes openspecs-<version>.zip, the plugin to unpack
 // into .obsidian/plugins, and openspecs-test-vault-<version>.zip, a vault with the plugin in it.
 import { execFileSync } from 'node:child_process';

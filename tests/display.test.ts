@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// Copyright (c) 2026 Mattias D'Hooghe (architectesassoc+)
+// Copyright (c) 2026 Mattias D'Hooghe
 import { expect, test } from 'vitest';
 import { plain, showConstruct, showPart } from '../src/display';
 import { locate, type Lang } from '../src/locate';

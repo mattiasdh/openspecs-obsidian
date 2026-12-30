@@ -5,6 +5,13 @@ All notable changes to this plugin are recorded here, in the form of
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-30
+
+### Changed
+
+- The plugin is credited to Mattias D'Hooghe.
+- It reads the notation with `openspecs-core` 0.2.0. The display does not change.
+
 ## [0.1.0] - 2026-12-29
 
 First beta release.
@@ -21,5 +28,6 @@ First beta release.
 - The words of the display in French, Dutch or English, following the `lang` of the note.
 - The plugin never writes to a note, uses no network and has no settings.
 
-[Unreleased]: https://github.com/mattiasdh/openspecs-obsidian/compare/0.1.0...HEAD
+[Unreleased]: https://github.com/mattiasdh/openspecs-obsidian/compare/0.1.1...HEAD
+[0.1.1]: https://github.com/mattiasdh/openspecs-obsidian/compare/0.1.0...0.1.1
 [0.1.0]: https://github.com/mattiasdh/openspecs-obsidian/releases/tag/0.1.0

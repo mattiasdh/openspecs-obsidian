@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// Copyright (c) 2026 Mattias D'Hooghe (architectesassoc+)
+// Copyright (c) 2026 Mattias D'Hooghe
 // What belongs to Obsidian or to other plugins stays theirs: task boxes, folding, embeds, content under the path of a note.
 import assert from 'node:assert/strict';
 

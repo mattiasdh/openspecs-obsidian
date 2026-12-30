@@ -3,7 +3,7 @@ import process from 'process';
 import { builtinModules } from 'node:module';
 
 const banner = `/*!
-OpenSpecs for Obsidian, by Mattias D'Hooghe (architectesassoc+), MPL-2.0.
+OpenSpecs for Obsidian, by Mattias D'Hooghe, MPL-2.0.
 Generated from the source, which is under the Mozilla Public License 2.0:
 https://github.com/mattiasdh/openspecs-obsidian and https://github.com/mattiasdh/openspecs
 See README.md, LICENSE and NOTICE.md.

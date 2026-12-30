@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// Copyright (c) 2026 Mattias D'Hooghe (architectesassoc+)
+// Copyright (c) 2026 Mattias D'Hooghe
 // `npm run e2e -- [live] [parts] [reading] [typed] [--version 1.16.2]`: the checks in a real Obsidian,
 // each file on a fresh one, on the oldest version supported and on a recent one. Track Changes is
 // run beside the plugin when TRACK_CHANGES names a folder with its main.js and manifest.json.

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// Copyright (c) 2026 Mattias D'Hooghe (architectesassoc+)
+// Copyright (c) 2026 Mattias D'Hooghe
 // Starts a real Obsidian (Linux, xvfb) on a copy of tests/vault with the built plugin, for the
 // end-to-end tests. The program is fetched once from the releases of Obsidian into ~/.cache.
 import { execFileSync, spawn } from 'node:child_process';

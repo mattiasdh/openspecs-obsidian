@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// Copyright (c) 2026 Mattias D'Hooghe (architectesassoc+)
+// Copyright (c) 2026 Mattias D'Hooghe
 import assert from 'node:assert/strict';
 
 const VIEW = '.workspace-leaf.mod-active .markdown-reading-view > .markdown-preview-view';

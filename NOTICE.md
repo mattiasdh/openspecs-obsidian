@@ -1,6 +1,6 @@
 # Notices
 
-OpenSpecs for Obsidian is Copyright (c) 2026 Mattias D'Hooghe (architectesassoc+), under the Mozilla Public
+OpenSpecs for Obsidian is Copyright (c) 2026 Mattias D'Hooghe, under the Mozilla Public
 License 2.0 (see LICENSE). `main.js` also holds `openspecs-core`, by the same author under the same licence.
 
 ## In `main.js`

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// Copyright (c) 2026 Mattias D'Hooghe (architectesassoc+)
+// Copyright (c) 2026 Mattias D'Hooghe
 // @vitest-environment jsdom
 import { expect, test } from 'vitest';
 import { showConstruct } from '../src/display';

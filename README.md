@@ -2,7 +2,7 @@
 
 Displays the notation of [OpenSpecs](https://github.com/mattiasdh/openspecs), the Open Construction
 Specifications format for the articles of specifications (cahier des charges, bestek), in Obsidian.
-By Mattias D'Hooghe (architectesassoc+). Beta version.
+By Mattias D'Hooghe. Beta version.
 
 The plugin changes only what is displayed. It never writes to a note, uses no network and has no settings.
 

@@ -1,9 +1,9 @@
 {
 	"name": "openspecs-obsidian",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"private": true,
 	"description": "Draws the notation of OpenSpecs, the Open Construction Specifications format, in Obsidian",
-	"author": "Mattias D'Hooghe (architectesassoc+)",
+	"author": "Mattias D'Hooghe",
 	"license": "MPL-2.0",
 	"type": "module",
 	"main": "main.js",
@@ -17,7 +17,7 @@
 		"package": "npm run -s build && node scripts/package.mjs"
 	},
 	"dependencies": {
-		"openspecs-core": "file:vendor/openspecs-core-0.1.0.tgz",
+		"openspecs-core": "file:vendor/openspecs-core-0.2.0.tgz",
 		"yaml": "2.9.1"
 	},
 	"devDependencies": {
